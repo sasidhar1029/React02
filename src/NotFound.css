@@ -1,0 +1,21 @@
+.notfound-container {
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.notfound-title {
+    font-size: 72px;
+    font-weight: 700;
+    color: #dc2626;
+    margin-bottom: 10px;
+}
+
+.notfound-text {
+    font-size: 38px;
+    color: #475569;
+}
